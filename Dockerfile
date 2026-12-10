@@ -1,4 +1,4 @@
-FROM ghcr.io/netbox-community/netbox:v4.7.6
+FROM ghcr.io/netbox-community/netbox:v4.7.7
 
 RUN set -x \
   && export DEBIAN_FRONTEND=noninteractive \
